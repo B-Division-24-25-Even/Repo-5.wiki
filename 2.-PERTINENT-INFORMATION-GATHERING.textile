@@ -36,7 +36,6 @@
 
     <h1>Pertinent Information Gathering Document</h1>
     <h2>Project Title: Dual-Lift Compact Automated Parking System using Pulley Mechanism</h2>
-    <p><strong>Team:</strong> [Your Team Name]</p>
     <p><strong>Budget:</strong> ₹4000</p>
     <p><strong>Capacity:</strong> 4 cars</p>
     <p><strong>Levels:</strong> 2 (Ground + First)</p>
