@@ -1,1 +1,3 @@
-![circuit](https://github.com/user-attachments/assets/57cabadf-e305-473f-ac3a-69908de6eb4d)
+
+![WhatsApp Image 2025-06-13 at 22 15 31_1ea99fef](https://github.com/user-attachments/assets/43c6166a-218a-4148-88b9-6c2ab5823fbb)
+
