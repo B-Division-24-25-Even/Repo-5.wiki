@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pertinent Information Gathering Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background: #fdfdfd;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #004080;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 10px;
+            border: 1px solid #aaa;
+        }
+        th {
+            background-color: #e0f0ff;
+        }
+        figcaption {
+            font-style: italic;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Pertinent Information Gathering Document</h1>
+    <h2>Project Title: Dual-Lift Compact Automated Parking System using Pulley Mechanism</h2>
+    <p><strong>Team:</strong> [Your Team Name]</p>
+    <p><strong>Budget:</strong> ₹4000</p>
+    <p><strong>Capacity:</strong> 4 cars</p>
+    <p><strong>Levels:</strong> 2 (Ground + First)</p>
+    <p><strong>Controller:</strong> ESP32 / Arduino</p>
+
+    <h2>1. Problem Context</h2>
+    <p>
+        Urban parking space is limited and inefficiently used. This project aims to solve that with a smart, compact, and low-cost vertical parking system using a pulley-based dual lift system. Each lift is independently controlled and capable of moving a single car between two levels.
+    </p>
+
+    <h2>2. Information Sources Explored</h2>
+    <ul>
+        <li>Internet searches and product reviews</li>
+        <li>YouTube tutorials</li>
+        <li>Journals and patents</li>
+        <li>Local shops and hardware vendors</li>
+        <li>Websites: instructables.com, arduino.cc, engineersgarage.com, etc.</li>
+    </ul>
+
+    <h2>3. DIY Projects and References</h2>
+    <p>We referred to more than 15 webpages and tutorials to understand existing mechanisms and ideas. Some of the best references include:</p>
+    <ul>
+        <li><a href="https://www.instructables.com/">Instructables</a></li>
+        <li><a href="https://forum.arduino.cc/">Arduino Forum</a></li>
+        <li><a href="https://www.youtube.com/">YouTube</a></li>
+        <li><a href="https://engineersgarage.com/">Engineers Garage</a></li>
+    </ul>
+
+    <h2>4. Components & Mechanisms</h2>
+    <table>
+        <caption>Table 1. Information Collected from Various Sources</caption>
+        <thead>
+            <tr>
+                <th>Sl. No.</th>
+                <th>Components or Parts Used</th>
+                <th>Electronics</th>
+                <th>Mechanical</th>
+                <th>Mechanism / Working Principle Identified</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>ESP32</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Microcontroller-based logic control</td>
+                <td><a href="https://docs.espressif.com/projects/esp-idf/en/latest/esp32/">ESP32 Docs</a></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>IR Sensor</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Object detection to trigger lift</td>
+                <td><a href="https://www.engineersgarage.com/ir-sensor/">EngineersGarage</a></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>DC Motor + Pulley</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Convert electrical energy to vertical motion</td>
+                <td><a href="https://www.youtube.com/watch?v=Xk9-rU1GC5Y">YouTube</a></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Relay Module / L298N</td>
+                <td>Yes</td>
+                <td>No</td>
+                <td>Motor control interface with microcontroller</td>
+                <td><a href="https://forum.arduino.cc/">Arduino Forum</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>5. Direct Solutions Available</h2>
+    <p>Solutions such as hydraulic vertical car lifts and commercial stacking systems exist, but are expensive and large in size. Our prototype mimics these with scaled-down electronics and manual control options.</p>
+
+    <h2>6. Local Observations</h2>
+    <ol>
+        <li>College robotics lab – observed pulley-controlled lift</li>
+        <li>Parking lifts in malls – noted car-lift structure and safety sensors</li>
+        <li>Local hardware shops – gear and pulley availability checked</li>
+        <li>Online product reviews – failure modes and best designs</li>
+        <li>Workshops – common screw/plywood mounting styles</li>
+    </ol>
+
+    <h2>7. Cost Estimation</h2>
+    <ul>
+        <li>ESP32 – ₹350</li>
+        <li>Relay/L298N module – ₹150</li>
+        <li>DC motors – ₹500</li>
+        <li>IR sensors – ₹100</li>
+        <li>Plywood, Screws, Pulleys – ₹1000</li>
+        <li>Wiring, Glue, Paint – ₹500</li>
+        <li><strong>Total: ₹2600 – ₹3000 (within budget)</strong></li>
+    </ul>
+
+    <h2>8. References</h2>
+    <ol>
+        <li>[1] R. Langer, "New Methods of Drug Delivery," Science, vol. 249, pp. 1527-1533, SEP 28, 1990.</li>
+        <li>[2] https://www.instructables.com</li>
+        <li>[3] https://forum.arduino.cc</li>
+        <li>[4] https://www.engineersgarage.com</li>
+        <li>[5] https://www.youtube.com/watch?v=Xk9-rU1GC5Y</li>
+    </ol>
+
+</body>
+</html>
